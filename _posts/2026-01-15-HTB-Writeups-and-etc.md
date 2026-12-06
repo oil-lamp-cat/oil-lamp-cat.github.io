@@ -51,6 +51,7 @@ pin: true
 |        **Reactor**        |             Easy              |     Linux      |     Active     |                           [Link](https://oil-lamp-cat.github.io/posts/HTB-Reactor-NSH/)                            |
 |         **Nexus**         | Easy(권한 상승은 Hard로 할래) |     Linux      |    retired     |                            [Link](https://oil-lamp-cat.github.io/posts/HTB-Nexus-NSH/)                             |
 |         **Touch**         |             Easy              |    Windows     |     Active     |                            [Link](https://oil-lamp-cat.github.io/posts/HTB-Touch-NSH/)                             |
+|      **DoubleTake**       |             Easy              |     Linux      |  Retired/free  |                          [Link](https://oil-lamp-cat.github.io/posts/HTB-DoubleTake-NSH/)                          |
 
 
 2026-10-25-
@@ -60,6 +61,7 @@ pin: true
 | :-------------: | :-----------------: | :---: | :-------: | :---------------------------------------------------------------: |
 | **ColdBoxEasy** |     Fundamental     | Linux |   free    | [Link](https://oil-lamp-cat.github.io/posts/PG-Play-ColdBoxEasy/) |
 |  **Amaterasu**  |     Fundamental     | Linux |   free    |  [Link](https://oil-lamp-cat.github.io/posts/PG-Play-Amaterasu/)  |
+|   **Blogger**   |     Fundamental     | Linux |   free    |   [Link](https://oil-lamp-cat.github.io/posts/PG-Play-Blogger/)   |
 
 ## Raccoon The Box
 

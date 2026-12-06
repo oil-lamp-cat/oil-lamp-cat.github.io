@@ -3,7 +3,6 @@ title: "[HTB] Nexus (Easy_Linux) 권한상승 부분의 코드 구현은 라이�
 date: 2026-09-20 20:26:00 +09:00
 categories: [Security & Hacking, HTB]
 tags: [Hack The Box, hacking, RedLabs, Linux]
-pin: true
 ---
 
 ![Nexus](https://github.com/user-attachments/assets/156e95ec-1dec-4933-b1da-ac6b91581142#.png)

@@ -4,7 +4,6 @@ date: 2026-09-05 12:31:00 +09:00
 categories: [Security & Hacking, HTB]
 tags: [Hack The Box, hacking, RedLabs, Linux]
 password: "20260905"
-pin: true
 ---
 
 ![Reactor](https://github.com/user-attachments/assets/595b3d95-b9e5-4d95-857f-4f971b759ad4#.png)

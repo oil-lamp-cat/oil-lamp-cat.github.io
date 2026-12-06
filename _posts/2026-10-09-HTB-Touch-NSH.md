@@ -4,7 +4,6 @@ date: 2026-10-10 10:43:00 +09:00
 categories: [Security & Hacking, HTB]
 tags: [Hack The Box, hacking, RedLabs, Windows]
 password: "20261010"
-pin: true
 ---
 
 ![Touch](https://github.com/user-attachments/assets/66c2776e-73ca-4dc6-a5ff-0a56c2f91231#.png)
